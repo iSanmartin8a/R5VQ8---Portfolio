@@ -1,0 +1,33 @@
+.main {
+    width: 80dvw;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: .2rem;
+    margin: auto;
+}
+
+.main_title {
+    font-family: "Poppins", sans-serif;
+    font-size: 5rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.main_subtitle {
+    font-family: "Poppins", sans-serif;
+    font-style: italic;
+    font-size: 2rem;
+    color: cornflowerblue;
+    font-weight: bold;
+    max-width: 60dvw;
+    text-align: end;
+}
+
+.main_description {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+    color: #ffffffe0;
+    max-width: 60dvw;
+}

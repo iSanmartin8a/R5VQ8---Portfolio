@@ -1,0 +1,46 @@
+{
+    "name": "Alejandro Sanmartín",
+    "profession": "Desarrollador Full Stack",
+    "description": "Desde pequeño mi ambición no ha tenido límites, es por eso que fomento mi propia creatividad a través de nuevos desafíos y proyectos personales. Tengo amplios intereses entre los que destacan el desarrollo de software y la economía. Todo esto acompañado por mi pasión por el arte, el diseño y la comunicación audiovisual.",
+    "email": "isanmartin8a@gmail.com",
+    "sections": [
+        {
+            "title": "General"
+        },
+        {
+            "title": "Estudios",
+            "items": [
+                {
+                    "grade": "Desarrollo de Aplicaciones Multiplataforma",
+                    "type": "Grado Superior",
+                    "location": "Salesianos Zaragoza",
+                    "city": "Zaragoza, España",
+                    "image": "studies/SALESIANOS.png",
+                    "hover": "studies/SALESIANOS_HOVER.png"
+                },
+                {
+                    "grade": "Desarrollo de Aplicaciones Web",
+                    "type": "Grado Superior",
+                    "location": "CPIFP Los Enlaces",
+                    "city": "Zaragoza, España",
+                    "image": "studies/LOSENLACES.png",
+                    "hover": "studies/LOSENLACES_HOVER.png"
+                },
+                {
+                    "grade": "Grado en Economía",
+                    "type": "Carrera Universitaria",
+                    "location": "Universidad de Zaragoza",
+                    "city": "Zaragoza, España",
+                    "image": "studies/UNIZAR.png",
+                    "hover": "studies/UNIZAR_HOVER.png"
+                }
+            ]
+        },
+        {
+            "title": "Laboral"
+        },
+        {
+            "title": "Proyectos"
+        }
+    ]
+}
