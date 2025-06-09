@@ -31,3 +31,29 @@
     color: #ffffffe0;
     max-width: 60dvw;
 }
+
+@media (max-width: 600px) {
+    .main {
+        width: 90dvw;
+        height: 75dvh;
+        padding: 1rem;
+        overflow: hidden;
+    }
+
+    .main_title {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    .main_subtitle {
+        font-size: 1rem;
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .main_description {
+        font-size: 0.8rem;
+        max-width: 100%;
+        text-align: center;
+    }
+}

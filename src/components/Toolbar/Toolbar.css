@@ -47,3 +47,9 @@
     opacity: 1 !important;
     transform: translateY(0);
 }
+
+@media (max-width: 600px) {
+    .toolbar {
+        width: 100dvw;
+    }
+}
