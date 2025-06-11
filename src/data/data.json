@@ -38,8 +38,46 @@
             ]
         },
         {
-            "title": "Profesional",
-            "icon": "icons/work.png"
+            "title": "Experiencia",
+            "icon": "icons/work.png",
+            "items": [
+                {
+                    "company": "K-Lagan",
+                    "contract": "Contrato indefinido",
+                    "position": "Desarrollador FullStack",
+                    "type": "Presencial",
+                    "city": "Zaragoza, España",
+                    "image": "images/work/klagan.png",
+                    "start": "Marzo 2024",
+                    "end": "Actualidad",
+                    "caption": "Lideré varios proyectos para un cliente, desarrollando soluciones en Backend con C# y SQL Server, FrontEnd con Angular y aplicaciones móviles con Ionic. Mejoré procesos de trazabilidad, gestión de laboratorio e inventario en una fábrica de prefabricados de hormigón.",
+                    "link": "https://k-lagan.com/es/"
+                },
+                {
+                    "company": "NTT Data",
+                    "contract": "Contrato en prácticas",
+                    "position": "Desarrollador Front End",
+                    "type": "Híbrido",
+                    "city": "Zaragoza, España",
+                    "image": "images/work/nttdata.png",
+                    "start": "Marzo 2023",
+                    "end": "Abril 2024",
+                    "caption": "Formé parte del equipo de FrontEnd participando en proyectos internacionales, desarrollando aplicaciones en JavaScript con Angular y React, y trabajando los estilos con Sass. Destacan un gestor de credenciales basado en blockchain y una plataforma de análisis de productos para e-commerce.",
+                    "link": "https://es.nttdata.com"
+                },
+                {
+                    "company": "Nervia",
+                    "contract": "Contrato en prácticas",
+                    "position": "Desarrollador FullStack",
+                    "type": "Presencial",
+                    "city": "Zaragoza, España",
+                    "image": "images/work/nervia.png",
+                    "start": "Marzo 2018",
+                    "end": "Junio 2018",
+                    "caption": "Primera experiencia profesional participando en un proyecto de consumo eléctrico, centrado en el desarrollo visual de la plataforma. Desarrollé aplicaciones en C# sobre .NET.",
+                    "link": "https://nerviatechnologies.info"
+                }
+            ]
         },
         {
             "title": "Proyectos"

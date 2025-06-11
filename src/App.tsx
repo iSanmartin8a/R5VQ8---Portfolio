@@ -1,10 +1,9 @@
+import './App.css'
 import Toolbar from './components/Toolbar/Toolbar'
 import Main from './sections/Main/Main'
 import Studies from './sections/Studies/Studies'
-import './App.css'
+import Work from './sections/Work/Experience';
 import { useEffect, useRef, useState } from 'react';
-import General from './sections/General/General';
-import Work from './sections/Work/Work';
 
 function App() {
   const contentRef = useRef<HTMLDivElement>(null);
@@ -16,7 +15,7 @@ function App() {
 
     const handleScroll = () => {
       const scrollTop = container.scrollTop;
-      const trigger = window.innerHeight / 2;
+      const trigger = window.innerHeight / 4;
       setToolbarVisible(scrollTop > trigger);
     };
 
@@ -38,11 +37,11 @@ function App() {
 
   return (
     <>
+      <Toolbar visible={toolbarVisible} onSectionClick={handleSectionClick} />
       <div className="content" ref={contentRef}>
-        <Toolbar visible={toolbarVisible} onSectionClick={handleSectionClick} />
         <Main id="main" />
         <Studies id="estudios" />
-        <Work id="profesional" />
+        <Work id="experiencia" />
         {/* <General id="general" /> */}
       </div>
     </>
