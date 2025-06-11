@@ -25,7 +25,7 @@
 }
 
 .studies_content {
-    padding: 8rem 0 10rem;
+    margin: 3rem 0 9rem;
     display: flex;
     flex-direction: row;
     justify-content: space-around;

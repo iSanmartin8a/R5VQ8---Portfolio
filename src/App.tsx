@@ -40,8 +40,8 @@ function App() {
       <Toolbar visible={toolbarVisible} onSectionClick={handleSectionClick} />
       <div className="content" ref={contentRef}>
         <Main id="main" />
-        <Studies id="estudios" />
         <Work id="experiencia" />
+        <Studies id="estudios" />
         {/* <General id="general" /> */}
       </div>
     </>

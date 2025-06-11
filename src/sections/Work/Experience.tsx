@@ -36,19 +36,6 @@ function Experience({ id }: { id: string }) {
 
       <div className="work_content">
         {workSection.items.map((work, index) => (
-
-
-
-
-
-
-
-
-
-
-
-
-
           <div key={index} className="work_content_card">
             <img src={images[`/src/assets/${work.image}`] ?? ''} alt={work.company} title={work.company} className="work_content_card_img" onClick={() => onIconClick(work.link)} />
             <div className="work_content_card_info">
@@ -60,21 +47,6 @@ function Experience({ id }: { id: string }) {
               <div className="work_content_card_info_caption">{work.caption}</div>
             </div>
           </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         ))}
       </div>
     </div>
