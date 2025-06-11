@@ -4,12 +4,19 @@ import * as data from '../../data/data.json';
 function Studies({ id }: { id: string }) {
 
   // dynamic import for images
-  const images = import.meta.glob('/src/assets/images/**/*', { eager: true, import: 'default' }) as Record<string, string>;
+  const images = import.meta.glob('/src/assets/**/*', { eager: true, import: 'default' }) as Record<string, string>;
 
   return (
     <>
       <div id={id} className="studies">
-        <div className="studies_title">{data.sections[1].title}</div>
+        <div className="studies_title">
+          <img
+            src={images[`/src/assets/${data.sections[1].icon}`]}
+            alt={data.sections[1].title}
+            className="studies_title_icon"
+          />
+          {data.sections[1].title}
+        </div>
         <div className="studies_content">
           {data.sections[1].items?.map((study, index) => {
 
@@ -17,12 +24,12 @@ function Studies({ id }: { id: string }) {
               <div key={index} className="studies_content_card">
                 <div className="studies_content_card_img">
                   <img
-                    src={images[`/src/assets/images/${study.image}`]}
+                    src={images[`/src/assets/${study.image}`]}
                     alt={study.city}
                     className="studies_content_card_img_item base"
                   />
                   <img
-                    src={images[`/src/assets/images/${study.hover}`] as string | undefined}
+                    src={images[`/src/assets/${study.hover}`] as string | undefined}
                     alt={study.city}
                     className="studies_content_card_img_item hover"
                   />

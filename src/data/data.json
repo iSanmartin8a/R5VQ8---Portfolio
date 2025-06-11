@@ -9,35 +9,37 @@
         },
         {
             "title": "Estudios",
+            "icon": "icons/studies.png",
             "items": [
                 {
                     "grade": "Desarrollo de Aplicaciones Multiplataforma",
                     "type": "Grado Superior",
                     "location": "Salesianos Zaragoza",
                     "city": "Zaragoza, España",
-                    "image": "studies/SALESIANOS.png",
-                    "hover": "studies/SALESIANOS_HOVER.png"
+                    "image": "images/studies/SALESIANOS.png",
+                    "hover": "images/studies/SALESIANOS_HOVER.png"
                 },
                 {
                     "grade": "Desarrollo de Aplicaciones Web",
                     "type": "Grado Superior",
                     "location": "CPIFP Los Enlaces",
                     "city": "Zaragoza, España",
-                    "image": "studies/LOSENLACES.png",
-                    "hover": "studies/LOSENLACES_HOVER.png"
+                    "image": "images/studies/LOSENLACES.png",
+                    "hover": "images/studies/LOSENLACES_HOVER.png"
                 },
                 {
                     "grade": "Grado en Economía",
                     "type": "Carrera Universitaria",
                     "location": "Universidad de Zaragoza",
                     "city": "Zaragoza, España",
-                    "image": "studies/UNIZAR.png",
-                    "hover": "studies/UNIZAR_HOVER.png"
+                    "image": "images/studies/UNIZAR.png",
+                    "hover": "images/studies/UNIZAR_HOVER.png"
                 }
             ]
         },
         {
-            "title": "Laboral"
+            "title": "Profesional",
+            "icon": "icons/work.png"
         },
         {
             "title": "Proyectos"

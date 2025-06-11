@@ -4,6 +4,7 @@ import Studies from './sections/Studies/Studies'
 import './App.css'
 import { useEffect, useRef, useState } from 'react';
 import General from './sections/General/General';
+import Work from './sections/Work/Work';
 
 function App() {
   const contentRef = useRef<HTMLDivElement>(null);
@@ -41,7 +42,8 @@ function App() {
         <Toolbar visible={toolbarVisible} onSectionClick={handleSectionClick} />
         <Main id="main" />
         <Studies id="estudios" />
-        <General id="general" />
+        <Work id="profesional" />
+        {/* <General id="general" /> */}
       </div>
     </>
   )

@@ -13,7 +13,7 @@ function Toolbar({ visible, onSectionClick }: ToolbarProps) {
       <div className={`toolbar ${visible ? 'visible' : ''}`}>
         <div className="toolbar_title" onClick={() => onSectionClick("main")}>{data.name.replace(' ', '_')}</div>
         <div className="toolbar_sections">
-          {data.sections.map((section: { title: string }, index: number) => (
+          {data.sections.slice(1).map((section: { title: string }, index: number) => (
             <div key={index} className="toolbar_sections_item" onClick={() => onSectionClick(section.title.toLowerCase())}>
               {section.title}
             </div>
