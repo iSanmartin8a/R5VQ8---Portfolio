@@ -22,6 +22,13 @@ export type Work = {
   link: string;
 };
 
+export type Project = {
+  title?: string;
+  subtitle?: string;
+  caption?: string;
+  blocked: boolean;
+};
+
 export type Section =
   | { title: "General" }
   | { title: "Proyectos" }

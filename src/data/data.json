@@ -1,5 +1,6 @@
 {
     "name": "Alejandro Sanmartín",
+    "nickname": "sanmartin8a",
     "profession": "Desarrollador Full Stack",
     "description": "Desde pequeño mi ambición no ha tenido límites, es por eso que fomento mi propia creatividad a través de nuevos desafíos y proyectos personales. Tengo amplios intereses entre los que destacan el desarrollo de software y la economía. Todo esto acompañado por mi pasión por el arte, el diseño y la comunicación audiovisual.",
     "email": "isanmartin8a@gmail.com",
@@ -49,6 +50,18 @@
                 }
             ]
         },
+                {
+            "title": "Proyectos",
+            "icon": "icons/projects.png",
+            "items": [
+                {
+                    "blocked": true
+                },
+                {
+                    "blocked": true
+                }
+            ]
+        },
         {
             "title": "Estudios",
             "icon": "icons/studies.png",
@@ -78,9 +91,6 @@
                     "hover": "images/studies/UNIZAR_HOVER.png"
                 }
             ]
-        },
-        {
-            "title": "Proyectos"
         }
     ]
 }

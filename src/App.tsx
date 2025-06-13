@@ -1,6 +1,8 @@
 import './App.css'
+import Footer from './components/Footer/Footer';
 import Toolbar from './components/Toolbar/Toolbar'
 import Main from './sections/Main/Main'
+import Projects from './sections/Projects/Projects';
 import Studies from './sections/Studies/Studies'
 import Work from './sections/Work/Experience';
 import { useEffect, useRef, useState } from 'react';
@@ -41,7 +43,9 @@ function App() {
       <div className="content" ref={contentRef}>
         <Main id="main" />
         <Work id="experiencia" />
+        <Projects id="proyectos" />
         <Studies id="estudios" />
+        <Footer />
         {/* <General id="general" /> */}
       </div>
     </>
