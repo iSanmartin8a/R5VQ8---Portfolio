@@ -9,7 +9,7 @@
 
 .work_title {
     font-family: "Poppins", sans-serif;
-    font-size: 2rem;
+    font-size: clamp(1.2rem, 5vw, 2rem);
     font-weight: bold;
     color: #ffffff;
     display: flex;
@@ -119,4 +119,21 @@
     flex-direction: row;
     gap: 1rem;
     align-items: center;
+}
+
+@media (max-width: 1200px) {}
+
+@media (max-width: 800px) {
+    .work_title {
+        padding-left: 1rem;
+    }
+
+    .work_title_icon {
+        width: 1.4rem;
+        height: 1.4rem;
+    }
+
+    /* .work_content_card_info {
+        flex-direction: column;
+    } */
 }

@@ -11,6 +11,9 @@ function Toolbar({ visible, onSectionClick }: ToolbarProps) {
   // images
   const images = import.meta.glob('/src/assets/logo/**/*', { eager: true, import: 'default' }) as Record<string, string>;
 
+  // size
+  // const breakpoint = useBreakpoint();
+
   return (
     <>
       <div className={`toolbar ${visible ? 'visible' : ''}`}>
