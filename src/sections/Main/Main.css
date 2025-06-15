@@ -89,7 +89,8 @@
 @media (max-width: 800px) {
     .main {
         width: initial;
-        height: 100dvh;
+        height: fit-content;
+        padding: 10rem 0 5rem;
         overflow: hidden;
     }
 
