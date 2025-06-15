@@ -34,6 +34,21 @@
     font-size: 1.5rem;
     text-transform: lowercase;
     cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    gap: .4rem;
+    justify-content: center;
+    align-items: center;
+    transition: .2s ease-in;
+}
+
+.toolbar_title:hover {
+    transform: scale(1.05);
+}
+
+.toolbar_title_icon {
+    width: 2.5rem;
+    height: 2.5rem;
 }
 
 .toolbar_sections {
