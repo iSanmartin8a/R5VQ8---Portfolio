@@ -25,7 +25,7 @@ function App() {
     return () => container.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // scroll on menu with offset and using the ids
+  // Scroll on menu with offset and using the ids
   const handleSectionClick = (section: string) => {
     const element = document.getElementById(section.toLowerCase());
     if (element && contentRef.current) {
