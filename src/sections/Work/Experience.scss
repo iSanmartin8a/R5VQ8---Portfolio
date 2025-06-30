@@ -136,7 +136,7 @@
 @media (max-width: 800px) {
     .work_content {
         &_card {
-            padding: 0 0 2rem 3rem;
+            padding: 0 0 2rem 2rem;
             flex-direction: column;
             align-items: flex-start;
 
@@ -152,15 +152,15 @@
                 &_info {
 
                     &_type {
-                        font-size: .5rem;
+                        font-size: .6rem;
                     }
 
                     &_position {
-                        font-size: 0.8rem;
+                        font-size: 1rem;
                     }
 
                     &_company {
-                        font-size: 0.7rem;
+                        font-size: 0.8rem;
                     }
                 }
             }

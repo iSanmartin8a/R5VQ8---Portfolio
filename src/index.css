@@ -28,7 +28,7 @@ body {
   display: flex;
   place-items: center;
   min-width: 320px;
-  min-height: 100vh;
+  min-height: 100dvh;
   /* GRADIENT */
   background: #000428;
   background: -webkit-linear-gradient(to right, #004e92, #000428);
