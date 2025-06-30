@@ -25,7 +25,7 @@ function Main({ id }: { id: string }) {
   return (
     <>
       <div id={id} className="main">
-        <Section height='75dvh'>
+        <Section height='100dvh'>
           <div className="main_content">
             <div className="main_content_subtitle">{data.profession}</div>
             <div className="main_content_title">{data.name}</div>
@@ -41,7 +41,7 @@ function Main({ id }: { id: string }) {
               </div>
             </div>
             <div className="main_content_back">
-              ""STAY BUSY""
+              STAY BUSY
             </div>
           </div>
         </Section>
