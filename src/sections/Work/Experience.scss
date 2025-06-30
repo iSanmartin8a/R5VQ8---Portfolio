@@ -1,29 +1,3 @@
-.work {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: .2rem;
-    margin: auto;
-}
-
-.work_title {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(1.2rem, 5vw, 2rem);
-    font-weight: bold;
-    color: #ffffff;
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
-    align-items: center;
-}
-
-.work_title_icon {
-    width: 2rem;
-    height: 2rem;
-    filter: brightness(0) invert(1);
-}
-
 .work_content {
     margin: 3rem 0 9rem;
     padding-top: 2rem;
@@ -132,8 +106,4 @@
         width: 1.4rem;
         height: 1.4rem;
     }
-
-    /* .work_content_card_info {
-        flex-direction: column;
-    } */
 }

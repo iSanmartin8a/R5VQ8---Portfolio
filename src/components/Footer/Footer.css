@@ -17,4 +17,13 @@
 
 @media (max-width: 1200px) {}
 
-@media (max-width: 800px) {}
+@media (max-width: 800px) {
+    .footer {
+        flex-direction: column-reverse;
+        font-size: .8rem;
+        text-align: center;
+        justify-content: center;
+        gap: .4rem;
+        margin-top: 0rem;
+    }
+}

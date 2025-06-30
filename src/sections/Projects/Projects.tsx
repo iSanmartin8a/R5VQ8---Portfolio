@@ -1,7 +1,8 @@
-import './Projects.css';
+import './Projects.scss';
 import * as dataJson from '../../data/data.json';
 import type { Data, Project } from '../../data/types';
 import { useEffect } from 'react';
+import Section from '../../components/Section/Section';
 
 function Projects({ id }: { id: string }) {
 
@@ -37,46 +38,39 @@ function Projects({ id }: { id: string }) {
 
   return (
     <div id={id} className="projects">
-      <div className="projects_title">
-        <img
-          src={images[`/src/assets/${proyectosSection.icon}`] ?? ''}
-          alt={proyectosSection.title}
-          className="projects_title_icon"
-        />
-        {proyectosSection.title}
-      </div>
-
-      <div className="projects_content">
-        {proyectosSection.items.map((project, index) => (
-          <div
-            key={index}
-            className={`projects_content_card${project.blocked ? ' blocked' : ''}`}
-          >
-            <div className="projects_content_card_img">
-              {project.blocked ? (
-                <div className="projects_content_card_img_blocked">
-                  <img
-                    src={images['/src/assets/icons/lock.png'] ?? ''}
-                    alt="No disponible"
-                    className="projects_content_card_img_blocked_img"
-                  />
-                </div>
-              ) : (
-                // <img
-                //   src={images[`/src/assets/${project.img}`] ?? ''}
-                //   alt={project.title}
-                //   className="projects_content_card_img_real"
-                // />
-                <div></div>
-              )}
+      <Section icon={proyectosSection.icon} title={proyectosSection.title}>
+        <div className="projects_content">
+          {proyectosSection.items.map((project, index) => (
+            <div
+              key={index}
+              className={`projects_content_card${project.blocked ? ' blocked' : ''}`}
+            >
+              <div className="projects_content_card_img">
+                {project.blocked ? (
+                  <div className="projects_content_card_img_blocked">
+                    <img
+                      src={images['/src/assets/icons/lock.png'] ?? ''}
+                      alt="No disponible"
+                      className="projects_content_card_img_blocked_img"
+                    />
+                  </div>
+                ) : (
+                  // <img
+                  //   src={images[`/src/assets/${project.img}`] ?? ''}
+                  //   alt={project.title}
+                  //   className="projects_content_card_img_real"
+                  // />
+                  <div></div>
+                )}
+              </div>
+              <div className="projects_content_card_info">
+                <div className="projects_content_card_info_title">{project.title}</div>
+                <div className="projects_content_card_info_subtitle">{project.subtitle}</div>
+              </div>
             </div>
-            <div className="projects_content_card_info">
-              <div className="projects_content_card_info_title">{project.title}</div>
-              <div className="projects_content_card_info_subtitle">{project.subtitle}</div>
-            </div>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      </Section>
     </div>
   );
 }

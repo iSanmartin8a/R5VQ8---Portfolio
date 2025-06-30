@@ -1,5 +1,6 @@
-import './Main.css'
+import './Main.scss'
 import * as data from '../../data/data.json';
+import Section from '../../components/Section/Section';
 
 function Main({ id }: { id: string }) {
 
@@ -24,19 +25,26 @@ function Main({ id }: { id: string }) {
   return (
     <>
       <div id={id} className="main">
-        <div className="main_subtitle">{data.profession}</div>
-        <div className="main_title">{data.name}</div>
-        <div className="main_description">{data.description}</div>
-        <div className="main_buttons">
-          <div className="main_buttons_item" onClick={() => onLinkedinClick()}>
-            <img className='main_buttons_item_img' src={images[`/src/assets/icons/linkedin.png`] ?? ''} alt='Linkedin de Alejandro Sanmartín' title='Linkedin' />
-            <span>LinkedIn</span>
+        <Section height='75dvh'>
+          <div className="main_content">
+            <div className="main_content_subtitle">{data.profession}</div>
+            <div className="main_content_title">{data.name}</div>
+            <div className="main_content_description">{data.description}</div>
+            <div className="main_content_buttons">
+              <div className="main_content_buttons_item" onClick={() => onLinkedinClick()}>
+                <img className='main_content_buttons_item_img' src={images[`/src/assets/icons/linkedin.png`] ?? ''} alt='Linkedin de Alejandro Sanmartín' title='Linkedin' />
+                <span>LinkedIn</span>
+              </div>
+              <div className="main_content_buttons_item" onClick={() => onCvClick()}>
+                <img className='main_content_buttons_item_img' src={images[`/src/assets/icons/cv.png`] ?? ''} alt='Currículum de Alejandro Sanmartín' title='Curriculum' />
+                <span>Currículum</span>
+              </div>
+            </div>
+            <div className="main_content_back">
+              ""STAY BUSY""
+            </div>
           </div>
-          <div className="main_buttons_item" onClick={() => onCvClick()}>
-            <img className='main_buttons_item_img' src={images[`/src/assets/icons/cv.png`] ?? ''} alt='Currículum de Alejandro Sanmartín' title='Curriculum' />
-            <span>Currículum</span>
-          </div>
-        </div>
+        </Section>
       </div>
     </>
   )
