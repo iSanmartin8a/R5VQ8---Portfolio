@@ -135,6 +135,8 @@
 
 @media (max-width: 800px) {
     .work_content {
+        margin: 3rem 0;
+
         &_card {
             padding: 0 0 2rem 2rem;
             flex-direction: column;
