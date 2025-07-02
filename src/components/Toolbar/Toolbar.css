@@ -29,6 +29,7 @@
     justify-content: center;
     align-items: center;
     transition: .2s ease-in;
+    color: #ffffff;
 }
 
 .toolbar_title:hover {
@@ -48,6 +49,7 @@
     text-transform: uppercase;
     font-weight: bold;
     letter-spacing: 2px;
+    color: #ffffff;
 }
 
 .toolbar_sections_item {
