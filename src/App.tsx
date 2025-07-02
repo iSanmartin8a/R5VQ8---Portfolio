@@ -6,6 +6,8 @@ import Projects from './sections/Projects/Projects';
 import Studies from './sections/Studies/Studies'
 import Work from './sections/Work/Experience';
 import { useEffect, useRef, useState } from 'react';
+import { Analytics } from "@vercel/analytics/react"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 function App() {
   const contentRef = useRef<HTMLDivElement>(null);
@@ -48,6 +50,8 @@ function App() {
         <Footer />
         {/* <General id="general" /> */}
       </div>
+      <Analytics />
+      <SpeedInsights />
     </>
   )
 }
