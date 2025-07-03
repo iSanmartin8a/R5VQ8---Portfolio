@@ -1,5 +1,4 @@
 .studies_content {
-    margin: 3rem 0 9rem;
     display: flex;
     flex-direction: row;
     justify-content: space-around;
@@ -104,12 +103,7 @@
     .studies {
         width: initial;
         height: fit-content;
-        padding: 0 0 3rem;
         overflow: hidden;
-    }
-
-    .studies_content {
-        margin: 3rem 0;
     }
 
     .studies_content_card {

@@ -12,4 +12,12 @@
 
 @media (max-width: 1200px) {}
 
-@media (max-width: 800px) {}
+@media (max-width: 800px) {
+    .section {
+        margin-bottom: 3rem;
+
+        &_content {
+            padding: 2rem 1rem;
+        }
+    }
+}

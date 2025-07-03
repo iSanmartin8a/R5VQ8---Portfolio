@@ -1,5 +1,4 @@
 .projects_content {
-    margin: 3rem 0 9rem;
     display: flex;
     flex-direction: row;
     gap: 2rem;
@@ -64,14 +63,29 @@
 @media (max-width: 800px) {
     .projects_content {
         flex-direction: column;
-        gap: 3rem;
-        margin: 3rem 0;
+        align-items: center;
+        gap: 1.4rem;
 
         &_card {
-            width: 90%;
-            height: 15rem;
+            width: 55dvw;
+            height: 10rem;
+            gap: .6rem;
+
+            &_img {
+                padding: .6rem;
+
+                &_blocked_img {
+                    width: 2.4rem;
+                    height: 2.4rem;
+                }
+            }
+
 
             &_info {
+                height: 2.4rem;
+                padding-left: .6rem;
+                gap: .2rem;
+
                 &_title {
                     width: 100%;
                 }

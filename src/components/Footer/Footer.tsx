@@ -1,4 +1,4 @@
-import './Footer.css'
+import './Footer.scss'
 
 function Footer() {
 
@@ -10,7 +10,7 @@ function Footer() {
     <>
       <div className="footer">
         <div className="footer_left">
-          © 2025 - sanmartin8a. Todos los derechos reservados.
+          © 2025 - sanmartin8a
         </div>
         <div className="footer_right" onClick={() => onContactClick()}>
           Contacto

@@ -1,5 +1,4 @@
 .work_content {
-    margin: 3rem 0 9rem;
     padding-top: 2rem;
     display: flex;
     flex-direction: column;
@@ -16,6 +15,7 @@
         padding-bottom: 2rem;
         margin-bottom: 2rem;
         padding-left: 3rem;
+        box-sizing: border-box;
 
         &::before {
             content: '';
@@ -137,7 +137,6 @@
 
 @media (max-width: 800px) {
     .work_content {
-        margin: 3rem 0;
 
         &_card {
             padding: 0 0 2rem 2rem;
