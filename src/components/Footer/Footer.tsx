@@ -10,7 +10,7 @@ function Footer() {
     <>
       <div className="footer">
         <div className="footer_left">
-          © 2025 - sanmartin8a
+          2025 © sanmartin8a
         </div>
         <div className="footer_right" onClick={() => onContactClick()}>
           Contacto
