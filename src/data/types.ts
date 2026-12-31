@@ -26,6 +26,8 @@ export type Project = {
   title?: string;
   subtitle?: string;
   caption?: string;
+  image?: string;
+  link?: string;
   blocked: boolean;
 };
 

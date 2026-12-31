@@ -97,3 +97,75 @@
         }
     }
 }
+
+// Proyectos publicados: imagen, título y texto en lugar de los huecos
+.projects_content_card:not(.blocked) {
+    height: auto;
+    min-height: 20rem;
+
+    .projects_content_card_img {
+        flex: none;
+
+        &_link {
+            display: block;
+        }
+
+        &_real {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1200 / 630;
+            border-radius: 12px;
+            transition: .2s ease-in-out;
+
+            &:hover {
+                transform: scale(0.98);
+            }
+        }
+    }
+
+    .projects_content_card_info {
+        height: auto;
+
+        &_title,
+        &_subtitle {
+            width: 100%;
+            flex: none;
+            background: none;
+        }
+
+        &_title a {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: cornflowerblue;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
+        &_subtitle {
+            font-family: 'Poppins', 'system-ui';
+            font-size: 1rem;
+            color: #ffffff;
+        }
+    }
+}
+
+@media (max-width: 800px) {
+    .projects_content_card:not(.blocked) {
+        width: 100%;
+        min-height: 0;
+
+        .projects_content_card_info {
+            padding-left: 0;
+
+            &_title a {
+                font-size: 1.2rem;
+            }
+
+            &_subtitle {
+                font-size: 0.8rem;
+            }
+        }
+    }
+}

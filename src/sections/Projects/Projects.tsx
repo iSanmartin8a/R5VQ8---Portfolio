@@ -55,16 +55,19 @@ function Projects({ id }: { id: string }) {
                     />
                   </div>
                 ) : (
-                  // <img
-                  //   src={images[`/src/assets/${project.img}`] ?? ''}
-                  //   alt={project.title}
-                  //   className="projects_content_card_img_real"
-                  // />
-                  <div></div>
+                  <a href={project.link} className="projects_content_card_img_link" tabIndex={-1} aria-hidden="true">
+                    <img
+                      src={images[`/src/assets/${project.image}`] ?? ''}
+                      alt=""
+                      className="projects_content_card_img_real"
+                    />
+                  </a>
                 )}
               </div>
               <div className="projects_content_card_info">
-                <div className="projects_content_card_info_title">{project.title}</div>
+                <div className="projects_content_card_info_title">
+                  {project.link ? <a href={project.link}>{project.title}</a> : project.title}
+                </div>
                 <div className="projects_content_card_info_subtitle">{project.subtitle}</div>
               </div>
             </div>

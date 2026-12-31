@@ -55,7 +55,11 @@
             "icon": "icons/projects.png",
             "items": [
                 {
-                    "blocked": true
+                    "blocked": false,
+                    "title": "Forja",
+                    "subtitle": "Tus entrenos de Hevy y Strava, como un videojuego de rol. App para Mac y Windows.",
+                    "image": "images/projects/forja.jpg",
+                    "link": "/forja"
                 },
                 {
                     "blocked": true
