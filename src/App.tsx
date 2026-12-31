@@ -17,7 +17,7 @@ export default function App() {
         <div className="who">
           <h1>Alejandro Sanmartín</h1>
           <div>
-            <p>Desarrollador full stack en Zaragoza. Hago webs y aplicaciones, del diseño a la base de datos. También estudié Economía, y me interesan el arte y el diseño.</p>
+            <p>Desarrollador fullstack en Zaragoza. Hago webs y aplicaciones, del diseño a la base de datos. También estudié Economía y me interesa el arte.</p>
             <p className="links">
               <a className="btn" href={`mailto:${EMAIL}`}>Escríbeme</a>
               <a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a>
@@ -74,7 +74,7 @@ export default function App() {
                   <h3>{s.grade}</h3>
                   <p className="soft">{s.place}, {s.year}</p>
                 </div>
-                <p>Trabajo final: {s.thesis.charAt(0).toLowerCase() + s.thesis.slice(1)}.</p>
+                <p>Trabajo final: {s.thesis}</p>
               </li>
             ))}
           </ol>
