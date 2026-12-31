@@ -14,8 +14,8 @@ export const PROJECTS: { name: string; image: string; link: string; action: stri
   },
   {
     name: 'Journalearn', image: journalearn, link: '/journalearn', action: 'Ver Journalearn',
-    text: 'Un diario para practicar idiomas: escribes sobre tu día y una IA te corrige el texto, lo puntúa y te da consejos para mejorar.',
-    tech: 'TypeScript, Next.js, Tailwind, OpenAI',
+    text: 'Un diario para practicar idiomas: escribes sobre tu día y una IA te corrige el texto, lo puntúa y te explica el porqué de cada cambio.',
+    tech: 'TypeScript, React, Next.js, OpenAI',
     code: 'https://github.com/iSanmartin8a/T2RJB---Journalearn',
   },
 ];
