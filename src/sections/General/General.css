@@ -1,9 +1,0 @@
-.general {
-    width: 80dvw;
-    height: 100dvh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: .2rem;
-    margin: auto;
-}

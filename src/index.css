@@ -1,82 +1,105 @@
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --cobalt: #1f3bff;
+  --ink: #0a0f2e;
+  --paper: #fff;
+  --soft: #565d80;
+  --pad: max(5vw, 20px);
+  color-scheme: light;
 }
 
-html {
-  color-scheme: only light;
-}
+* { box-sizing: border-box; min-width: 0; margin: 0; }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-
-a:hover {
-  color: #535bf2;
-}
+html { scroll-behavior: smooth; background: var(--cobalt); }
 
 body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100dvh;
-  /* GRADIENT */
-  background: #000428;
-  background: -webkit-linear-gradient(to right, #004e92, #000428);
-  background: linear-gradient(to right, #004e92, #000428);
-
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 17px/1.55 'Archivo Variable', Archivo, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+h1, h2, .motto { font-weight: 800; font-stretch: 125%; line-height: .95; letter-spacing: -.035em; text-wrap: balance; }
+h3 { font-size: 1.3rem; font-weight: 700; line-height: 1.2; }
+p { text-wrap: pretty; }
+ol, dl { list-style: none; padding: 0; }
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.links a { padding-block: 10px; }
+.links .btn { padding: 12px 22px; background: var(--paper); color: var(--ink); font-weight: 650; text-decoration: none; transition: background .15s, color .15s; }
+.links .btn:hover { background: var(--ink); color: var(--paper); }
+
+/* Portada */
+.hero {
+  position: relative;
+  min-height: max(100svh, 620px);
+  padding: 0 var(--pad) clamp(28px, 5vh, 56px);
+  display: grid;
+  grid-template: auto 1fr auto / minmax(0, 1fr);
+  background: var(--cobalt);
+  color: var(--paper);
+  overflow: hidden;
+}
+nav { display: flex; flex-wrap: wrap; gap: 0 28px; padding-block: 16px; }
+nav a { padding-block: 10px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav .nick { margin-right: auto; font-weight: 700; }
+.eye { align-self: center; justify-self: end; width: min(62vw, 80vh); height: auto; margin: -2vh -2vw -4vh 0; }
+.lid { fill: var(--ink); }
+.white { fill: var(--paper); }
+.iris { transition: transform .18s ease-out; }
+.blink { transform: translateY(-130px); animation: blink 7s infinite; }
+@keyframes blink { 0%, 95%, 100% { transform: translateY(-130px); } 97%, 98% { transform: none; } }
+.who { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px 5vw; align-items: end; }
+.who h1 { font-size: clamp(2.6rem, 7.2vw, 7.5rem); margin-left: -.04em; }
+.who .links { margin-top: 18px; }
+
+/* Proyectos */
+main h2 { font-size: clamp(2.4rem, 6vw, 5.6rem); margin: 0 0 clamp(28px, 4.5vw, 64px) -.04em; }
+.projects { padding: clamp(56px, 8vw, 110px) var(--pad); background: var(--ink); color: var(--paper); }
+.projects ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px clamp(24px, 4vw, 64px); padding: 0; list-style: none; }
+.projects li { display: flex; flex-direction: column; }
+.projects h3 { margin: 24px 0 8px; font-size: clamp(1.5rem, 2.2vw, 2rem); font-stretch: 115%; }
+.projects .links { margin-top: auto; padding-top: 20px; }
+.projects .btn:hover { background: var(--cobalt); color: var(--paper); }
+.tech { margin-top: 8px; color: #aab2dc; }
+.shot { display: block; overflow: hidden; outline: 1px solid #2a3160; }
+.shot img { display: block; width: 100%; aspect-ratio: 1440 / 860; object-fit: cover; transition: transform .3s ease-out; }
+.shot:hover img { transform: scale(1.02); }
+
+/* Experiencia, estudios y tecnologías */
+.plain { padding: clamp(56px, 8vw, 110px) var(--pad) 0; }
+.plain:last-child { padding-bottom: clamp(56px, 9vw, 130px); }
+.plain li { display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px 4vw; }
+.plain li + li { margin-top: clamp(32px, 4vw, 56px); }
+.soft { color: var(--soft); }
+h3 a { text-decoration: none; }
+h3 a:hover { color: var(--cobalt); text-decoration: underline; }
+dl { display: grid; gap: 20px; }
+dl div { display: grid; grid-template-columns: 1fr 1.4fr; gap: 0 4vw; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+
+/* Contacto */
+footer { padding: clamp(40px, 6vw, 80px) var(--pad) 28px; background: var(--cobalt); color: var(--paper); }
+.motto { font-size: clamp(3.2rem, 15.2vw, 18rem); margin-left: -.05em; white-space: nowrap; }
+footer div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; margin-top: clamp(28px, 5vw, 64px); }
+.mail { font-size: clamp(1.1rem, 2vw, 1.6rem); font-weight: 650; }
+
+@media (max-width: 760px) {
+  .hero { min-height: 100svh; }
+  .eye { width: 100%; max-height: 48svh; justify-self: center; margin: 0; }
+  .who, .projects ul, .plain li, dl div { grid-template-columns: 1fr; }
+  .who h1 { font-size: clamp(2.2rem, 11.4vw, 4.6rem); }
+  nav { gap: 0 clamp(10px, 3.4vw, 20px); font-size: 15px; }
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-
-button:hover {
-  border-color: #646cff;
-}
-
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-
-  a:hover {
-    color: #747bff;
-  }
-
-  button {
-    background-color: #f9f9f9;
-  }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .blink { animation: none; }
+  .shot img { transition: none; }
 }
