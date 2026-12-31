@@ -10,6 +10,7 @@ export const PROJECTS: { name: string; image: string; link: string; action: stri
     name: 'Forja', image: forja, link: '/forja', action: 'Ver Forja',
     text: 'Una aplicación para Mac y Windows que convierte tus entrenos de Hevy y Strava en un videojuego de rol, con niveles, atributos y misiones.',
     tech: 'TypeScript, React, Electron, Node.js',
+    code: 'https://github.com/iSanmartin8a/YMT0N---Forja',
   },
   {
     name: 'Journalearn', image: journalearn, link: '/journalearn', action: 'Ver Journalearn',
