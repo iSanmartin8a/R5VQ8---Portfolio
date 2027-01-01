@@ -2,6 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     { "source": "/journalearn", "destination": "https://journalearn.vercel.app/journalearn" },
-    { "source": "/journalearn/:path*", "destination": "https://journalearn.vercel.app/journalearn/:path*" }
+    { "source": "/journalearn/:path*", "destination": "https://journalearn.vercel.app/journalearn/:path*" },
+    { "source": "/domingo", "destination": "https://domingo-sanmartin8a.vercel.app/domingo" },
+    { "source": "/domingo/", "destination": "https://domingo-sanmartin8a.vercel.app/domingo" },
+    { "source": "/domingo/:path*", "destination": "https://domingo-sanmartin8a.vercel.app/domingo/:path*" }
   ]
 }

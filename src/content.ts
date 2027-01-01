@@ -1,3 +1,4 @@
+import domingo from './images/domingo.jpg';
 import forja from './images/forja.jpg';
 import journalearn from './images/journalearn.jpg';
 
@@ -17,6 +18,12 @@ export const PROJECTS: { name: string; image: string; link: string; action: stri
     text: 'Un diario para practicar idiomas: escribes sobre tu día y una IA te corrige el texto, lo puntúa y te explica el porqué de cada cambio.',
     tech: 'TypeScript, React, Next.js, OpenAI',
     code: 'https://github.com/iSanmartin8a/T2RJB---Journalearn',
+  },
+  {
+    name: 'Domingo', image: domingo, link: '/domingo', action: 'Ver Domingo',
+    text: 'Un calendario para ver tu semana, tu mes o tu año de un vistazo, con las pelis que has visto, los libros que has leído y los domingos que te quedan.',
+    tech: 'TypeScript, React, Supabase, PostgreSQL',
+    code: 'https://github.com/iSanmartin8a/K4N8D---Domingo',
   },
 ];
 
