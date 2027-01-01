@@ -1,6 +1,7 @@
 import domingo from './images/domingo.jpg';
 import forja from './images/forja.jpg';
 import journalearn from './images/journalearn.jpg';
+import kes from './images/kes.jpg';
 
 export const EMAIL = 'isanmartin8a@gmail.com';
 export const LINKEDIN = 'https://www.linkedin.com/in/sanmartin8a/';
@@ -24,6 +25,12 @@ export const PROJECTS: { name: string; image: string; link: string; action: stri
     text: 'Un calendario para ver tu semana, tu mes o tu año de un vistazo, con las pelis que has visto, los libros que has leído y los domingos que te quedan.',
     tech: 'TypeScript, React, Supabase, PostgreSQL',
     code: 'https://github.com/iSanmartin8a/K4N8D---Domingo',
+  },
+  {
+    name: 'Keep Eat Simple', image: kes, link: '/keepeatsimple', action: 'Ver Keep Eat Simple',
+    text: 'Un planificador de comidas: organizas tu semana una vez y se repite sola hasta que la cambias. También te ayuda a hacer la lista de la compra.',
+    tech: 'TypeScript, Angular, Node.js, Express, SQLite',
+    code: 'https://github.com/iSanmartin8a/A2ESN---KES',
   },
 ];
 

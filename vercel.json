@@ -5,6 +5,9 @@
     { "source": "/journalearn/:path*", "destination": "https://journalearn.vercel.app/journalearn/:path*" },
     { "source": "/domingo", "destination": "https://domingo-sanmartin8a.vercel.app/domingo" },
     { "source": "/domingo/", "destination": "https://domingo-sanmartin8a.vercel.app/domingo" },
-    { "source": "/domingo/:path*", "destination": "https://domingo-sanmartin8a.vercel.app/domingo/:path*" }
+    { "source": "/domingo/:path*", "destination": "https://domingo-sanmartin8a.vercel.app/domingo/:path*" },
+    { "source": "/keepeatsimple", "destination": "https://kes.fly.dev/keepeatsimple" },
+    { "source": "/keepeatsimple/", "destination": "https://kes.fly.dev/keepeatsimple/" },
+    { "source": "/keepeatsimple/:path*", "destination": "https://kes.fly.dev/keepeatsimple/:path*" }
   ]
 }
